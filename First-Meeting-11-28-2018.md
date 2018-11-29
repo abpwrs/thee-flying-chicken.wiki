@@ -54,3 +54,9 @@ General WebDev -- based on technology
 ### How do we approach this
 We are going to start with web scraping as a group
 The future plan is to work through area by area together
+
+## Action Items
+AP --> Throw tutorials at JT DR and DC
+JT --> scrapy -- add a file to this repo  
+DR --> scrapy -- add a file to this repo  
+DC --> scrapy -- add a file to this repo  

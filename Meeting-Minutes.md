@@ -1,3 +1,4 @@
 # Meeting Minutes
   
 #### [First Meeting 11/28/2018](https://github.com/abpwrs/thee-flying-chicken/wiki/First-Meeting-11-28-2018)
+#### [Meeting 01/22/2019](https://github.com/abpwrs/thee-flying-chicken/wiki/Meeting-01-22-2019)
